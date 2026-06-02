@@ -1,0 +1,25 @@
+{
+  "name": "scriptscrapping",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc -w",
+    "dev:watch": "nodemon src/scrapeSympla.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^22.9.0",
+    "puppeteer": "^23.7.1",
+    "typescript": "^5.6.3",
+    "website-scraper": "^5.3.1"
+  },
+  "devDependencies": {
+    "@types/website-scraper": "^1.2.10",
+    "nodemon": "^3.1.7",
+    "ts-node": "^10.9.2"
+  }
+}
